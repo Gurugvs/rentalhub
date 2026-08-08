@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom';
+export default function ClientDashboard() { return <div className='space-y-4'><h1 className='text-2xl font-bold'>Client Dashboard</h1><div className='card p-4'>Manage your profile, favorites and enquiries.<div className='mt-3 flex gap-2'><Link className='btn-primary' to='/client/favorites'>Favorites</Link><Link className='btn-outline' to='/client/enquiries'>My Enquiries</Link></div></div></div>; }
