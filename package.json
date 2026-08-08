@@ -1,0 +1,13 @@
+{
+  "name": "rental-home-management-system",
+  "version": "1.0.0",
+  "description": "Production-Ready Rental Home Management System (MERN Stack)",
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"bgBlue.bold,bgMagenta.bold\" \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run dev",
+    "seed": "npm run seed --prefix server"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
